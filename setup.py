@@ -28,7 +28,7 @@ setup(
     url="https://github.com/crescendo-medix/zarque-profiling",
     license="MIT",
     description="Data profiling tools for Big Data",
-    python_requires=">=3.7, <3.12",
+    python_requires=">=3.9, <3.14",
     install_requires=requirements,
     extras_require={
         "notebook": [
@@ -54,6 +54,8 @@ setup(
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
     ],
     keywords="big-data polars pandas data-profiling eda data-science data-analysis python jupyter ipython",
     long_description=long_description,
