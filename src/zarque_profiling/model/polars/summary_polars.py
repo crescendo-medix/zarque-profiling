@@ -73,6 +73,7 @@ def polars_describe_1d(
             "Time": "DateTime",
             "DateTime": "DateTime",
             "Datetime(tu='us', tz=None)": "DateTime",
+            "Datetime(time_unit='us', time_zone=None)": "DateTime",
             "Duration": "DateTime",
         }[dtype]        # TODO Data type Object?
 
