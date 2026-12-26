@@ -170,5 +170,5 @@ ProfileReport(
 
 ### Update
 
-- 0.5.17  Library version upgrade. See requirements.txt
+- 0.5.27  Library version upgrade. See requirements.txt
 - 0.5.38 Add "Datetime(time_unit='us', time_zone=None)" to the data type.
